@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd">
+       
+    <bean id="student" class="com.klu.Skill_04_Setter.Student">
+        <property name="id" value="1"/>
+        <property name="name" value="Sonu"/>
+        <property name="academicYear" value="2026"/>
+        <property name="email" value="Sonu@gmail.com"/>
+        <property name="course" ref="course"/>
+    </bean>
+   
+    <bean id="course" class="com.klu.Skill_04_Setter.Course">
+        <property name="id" value="101"/>
+        <property name="title" value="Spring Framework"/>
+    </bean>
+
+
+</beans>
